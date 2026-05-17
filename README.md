@@ -1,0 +1,1 @@
+Aplicar conocimientos técnicos de frameworks web (Laravel) en un proyecto real, utilizando herramientas modernas de desarrollo y buenas prácticas.
